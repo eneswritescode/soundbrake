@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Hardened Runtime için temel yetkiler -->
+  <key>com.apple.security.app-sandbox</key>       <false/>
+  <key>com.apple.security.cs.allow-jit</key>       <false/>
+  <key>com.apple.security.network.client</key>     <false/>
+
+  <!-- System ses seviyesine erişim -->
+  <key>com.apple.security.device.audio-input</key> <false/>
+
+  <!-- Notarizasyon zorunlu kılar; hardened runtime etkin olmalı -->
+  <key>com.apple.security.cs.disable-library-validation</key> <false/>
+</dict>
+</plist>
